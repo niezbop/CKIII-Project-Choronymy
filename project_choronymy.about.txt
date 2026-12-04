@@ -19,17 +19,7 @@ For example, at the time of writing this, Rosetta is only updated for 1.7.1 and 
 
 [h1]Load Order[/h1]
 
-Your load order should only include Project Choronymy (this mod), preceded by Immersive Toponyms which this mod relies on to get some fonts. However, [b]please subscribe to the other mods[/b] this mod uses. It would not exist if these other ones did not.
-
-[i]NOTE[/i]: At the time of writing this, activating Rosetta will cause your court names to be named "Royal Court of TITLE_DEFINITIVE_NAME". In order to bypass this issue, simply deactivate Rosetta in your load order.
-
-Your load order should end up looking like:
-[list]
-[*] [i]Other mods before...[/i]
-[*] Immersive Toponyms
-[*] Project Choronymy
-[*] [i]Other mods after...[/i]
-[/list]
+Your load order should only include Project Choronymy (this mod). However, [b]please subscribe to the other mods[/b] this mod uses. It would not exist if these other ones did not.
 
 [h1]Compatibility[/h1]
 
